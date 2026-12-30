@@ -44,9 +44,4 @@ For direct delivery, get a free key at https://web3forms.com, then add `VITE_WEB
 2. At vercel.com choose Add New > Project and import it. The Vite preset is detected.
 3. Deploy. Later pushes redeploy automatically.
 
-Or from this folder: `npx vercel` then `npx vercel --prod`.
-With a custom domain, set `VITE_SITE_URL=https://yourdomain` so social previews use it.
-
-## Before publishing
-- Your phone number is public on the site and in the resume PDF. Set `phone: ''` to hide it on the page.
-- Check that GRSE allows the internship metrics and any AISecMonitor screenshots to be public.
+https://aditi-keshri-portfolio.vercel.app/
